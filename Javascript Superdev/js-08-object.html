@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Objects
+    </title>
+  </head>
+  <main>
+    <script>
+
+      /*Example 1*/
+      const product = {
+      name: 'Toy'+' Nak',
+        price : 20+20/2
+      };
+
+      /*select object to display*/
+      console.log(product);
+      console.log(product.name);
+      console.log(product.price);
+
+      /*change object name*/
+      product.name = 'red Toy';
+      console.log(product);
+
+      /*add */
+      product.newProperty = true;
+      console.log(product);
+
+      /*delete*/
+      delete product.newProperty;
+      console.log(product);
+
+
+
+      /*Example 2*/
+      const product2 = {
+        name: 'shirt',
+        ['delivery-time']: '1 day',
+        rating: {
+          stars: 4.5,
+          count: 87
+        },
+        fun: function function1 (){
+          console.log('function inside obj');
+        }
+      };
+       console.log(product2);
+       console.log(product2.name);
+       console.log(product2['name']);
+       console.log(product2['delivery-time']);
+       console.log(product2.rating.count);
+       product2.fun();
+
+       console.log(JSON.stringify(product2));
+       const jsonString = JSON.stringify(product2);
+       console.log(JSON.parse(jsonString));
+
+       console.log('hello'.length);
+       console.log('hello'.toUpperCase());
+
+    </script>
+  </main>
+</html>

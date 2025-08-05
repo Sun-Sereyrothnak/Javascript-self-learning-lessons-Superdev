@@ -1,0 +1,50 @@
+body {
+  background-color: rgb(29, 25, 25);
+}
+
+.Title {
+  font-family: Arial;
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+}
+.move-icon {
+  height: 50px;
+}
+.move-button {
+  background-color: transparent;
+  border: 3px solid white;
+  width: 120px;
+  height: 120px;
+  border-radius: 60px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+.result {
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: 50px;
+  font-family: Arial;
+  color: white;
+}
+.img-move-result {
+  background-color: transparent;
+  width: 50px;
+  height: 50px;       
+}
+.move {
+  color: white;
+  font-family: Arial;
+}
+.score {
+  color: white;
+  font-family: Arial;
+  margin-top: 60px;
+}
+.reset-score-button {
+  font-family: Arial;
+  font-weight: 500;
+  height: 35px;
+  width: 110px;
+  cursor: pointer;
+}

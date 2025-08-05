@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Exercise</title>
+</head>
+<body>
+  <button class="js-first-button">9a</button>
+  <button class="js-second-button">9b</button>
+
+  <p>9c</p>
+  <button onclick="
+    document.querySelector('.js-result')
+      .innerHTML = 'You chose:heads';
+  ">heads</button>
+
+  <button onclick="
+    document.querySelector('.js-result')
+      .innerHTML = 'You chose:tails';">tails</button>
+  <p class="js-result"></p> 
+
+  <p>9d</p>
+  <input placeholder="Name" type="text" class="js-name-input" onkeydown="
+    handleCostkeydown(event);
+  ">
+  <button onclick="
+    displayName();
+  ">Submit</button>
+  <p class="js-message"></p>
+
+  <script>
+    console.log(document.querySelector('.js-first-button'));
+
+    document.querySelector('.js-second-button')
+      .innerHTML = '9b done!';
+
+    function displayName(){
+      const inputElement = document.querySelector('.js-name-input');
+      document.querySelector('.js-message')
+        .innerHTML =  `Your name is:${inputElement.value}`;
+    }
+
+    function handleCostkeydown(event){
+      console.log(event.key);
+
+      if(event.key === 'Enter'){
+        displayName();
+      }
+    }
+
+  </script>
+</body>
+</html>

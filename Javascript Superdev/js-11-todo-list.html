@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <link rel="Stylesheet" href="Styles/js-11-todo-list.css">
+</head>
+<body>
+  <p>Todo List</p>
+
+  <div class="todo-input-grid">
+    <input type="text" placeholder="Todo name" class="js-name-input todo-input">
+    <input class="due-date-input js-due-date-input" type="date">
+    <button onclick="
+      addTodo();
+    " class="add-button">Add</button>
+  </div>
+
+  <div class="js-todo-list todo-grid"></div>
+
+    <script src="Scripts/js-11-todo-list.js"></script>
+</body>
+</html>
